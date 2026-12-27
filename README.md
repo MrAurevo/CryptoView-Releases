@@ -1,12 +1,12 @@
 # CryptoView
 
-[![CryptoView version](https://img.shields.io/github/v/release/Mr-Aurevo-X/CryptoView-Releases?style=flat-square&label=&color=e53935)](https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest)
+[![CryptoView version](https://img.shields.io/github/v/release/MrAurevo/CryptoView-Releases?style=flat-square&label=&color=e53935)](https://github.com/MrAurevo/CryptoView-Releases/releases/latest)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
 [![Platform: Windows 10/11 x64](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-555?style=flat-square)](#download)
 
 A local crypto journal for Windows: news, prices, coin pages and market analyses, read straight from public sources. No price prediction, no investment advice.
 
-This repository hosts the official installers. The source code is in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit) (`apps/cryptoview`).
+This repository hosts the official installers. The source code is in [ViewKit](https://github.com/MrAurevo/ViewKit) (`apps/cryptoview`).
 
 ![CryptoView](docs/screenshots/ui.png)
 
@@ -24,7 +24,7 @@ CryptoView is a reading tool, not investment advice nor a crypto-asset service p
 
 ## Download
 
-1. Download `CryptoView_<version>_x64-setup.exe` from the [latest release](https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest).
+1. Download `CryptoView_<version>_x64-setup.exe` from the [latest release](https://github.com/MrAurevo/CryptoView-Releases/releases/latest).
 2. Check its SHA-256 against the one given in the release note:
 
    ```powershell
@@ -43,11 +43,11 @@ No account, no telemetry, no Mr-Aurevo-X server. Every request goes straight fro
 
 ## Build from source
 
-See the [ViewKit README](https://github.com/Mr-Aurevo-X/ViewKit#build-from-source): `npm install`, `npm run check`, then `npm run installer` in `apps/cryptoview`.
+See the [ViewKit README](https://github.com/MrAurevo/ViewKit#build-from-source): `npm install`, `npm run check`, then `npm run installer` in `apps/cryptoview`.
 
 ## Security / Contributing
 
-Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
+Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/MrAurevo/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## License
 
@@ -57,4 +57,4 @@ Versions 0.3.1 and earlier were released under the PolyForm Noncommercial Licens
 
 ---
 
-[mr-aurevo-x.github.io](https://mr-aurevo-x.github.io)
+[mraurevo.com](https://mraurevo.com)
